@@ -1,0 +1,19 @@
+TRUCKGPS PRO — PACHET REPARARE GPS
+
+Pachetul păstrează HTML-ul existent și aplică automat modificările GPS în timpul build-ului.
+
+Fișiere:
+- package.json
+- capacitor.config.json
+- src/gps-bridge.js
+- scripts/patch-html.py
+- .github/workflows/android.yml
+
+IMPORTANT:
+1. Păstrează fișierul HTML actual din repository (Index.html sau www/index.html).
+2. Încarcă fișierele din acest pachet în repository, păstrând directoarele.
+3. Nu șterge și nu redenumi HTML-ul actual.
+4. Commit pe branch-ul main; GitHub Actions va porni build-ul.
+5. Instalează APK-ul nou și permite accesul la Locație precisă.
+
+Patcherul oprește build-ul dacă nu găsește structura HTML așteptată, ca să nu modifice un fișier diferit accidental.
