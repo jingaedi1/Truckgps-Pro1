@@ -1,8 +1,0 @@
-{
-  "appId": "ro.truckgps.pro",
-  "appName": "TruckGPS Pro",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
-}
